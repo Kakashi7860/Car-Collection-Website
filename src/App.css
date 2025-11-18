@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+  color: #ffffff;
+}
+
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #0f0f0f 100%);
+  padding: 40px 20px;
+}
+
+.luxury-header {
+  text-align: center;
+  margin-bottom: 60px;
+  animation: fadeIn 1s ease-in;
+}
+
+.luxury-title {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #d4af37 0%, #f4e4c1 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-transform: uppercase;
+  animation: slideDown 0.8s ease;
+}
+
+.luxury-subtitle {
+  font-size: 18px;
+  color: #b0b0b0;
+  letter-spacing: 1px;
+  font-weight: 300;
+  animation: slideUp 0.8s ease;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: 400px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  color: #b0b0b0;
+  font-size: 18px;
+  letter-spacing: 1px;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .luxury-title {
+    font-size: 36px;
+  }
+
+  .luxury-subtitle {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 30px 15px;
+  }
+
+  .luxury-header {
+    margin-bottom: 40px;
+  }
+
+  .luxury-title {
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  .luxury-subtitle {
+    font-size: 14px;
+  }
+
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
